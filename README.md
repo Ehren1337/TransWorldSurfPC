@@ -18,3 +18,11 @@ through `TEMP_RECOMP_SDK`.
 Run `Build.bat -CheckOnly -NoInstall` for a read-only requirements and
 input check. Add `-Image "ISO\TransWorld Surf (USA).iso"` on a fresh
 checkout.
+
+## License
+
+The [No-Sale License](LICENSE) allows you to use, fork, modify, and share
+covered project code for free. Selling it or charging for access is prohibited.
+The SDK and third-party components retain their own licenses.
+
+See the [contribution policy](CONTRIBUTING.md) for outside pull requests.
