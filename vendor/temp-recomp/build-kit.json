@@ -3117,18 +3117,7 @@
     "README.md": "d3c7d458e64559be3cf1239db9332df61792fa19aa66e5f920b0e90d84cb5066"
   },
   "prebuilt_tools": false,
-  "source_revision": "601a28e73bbac887cbe8f6d866af539b51e881f1",
-  "source_mode": "committed-reviewed-overlay",
-  "scope": "Build inputs only; no game assets or compatibility certification.",
-  "reviewed_overlay": {
-    "schema": 1,
-    "base_revision": "601a28e73bbac887cbe8f6d866af539b51e881f1",
-    "files": {
-      "src/runtime/app/game_files.cpp": {
-        "before_sha256": "5e80bb352ea13951b9a8d08ba861a348675756f26066f58aef89d32595516d70",
-        "after_sha256": "5b45aba27af782acf6c5c066bc7663bdf9cd52388cde03ff83ac42548a12c33d"
-      }
-    },
-    "scope": "Log ISO paths as UTF-8 so Windows can load matching renamed discs."
-  }
+  "source_revision": "0ef1e81daa41b446fb4390a91996872535cf9412",
+  "source_mode": "committed",
+  "scope": "Build inputs only; no game assets or compatibility certification."
 }
