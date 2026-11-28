@@ -740,7 +740,7 @@
     "src/runtime/app/app.h": "72c2d0ef60391fc81bb7366d1d00a5f0d91be15b29c9ebddd48540409c228b01",
     "src/runtime/app/benchmark_frame_cap.h": "58166ee3a8e7db96b79ccdeadb472225fcc7c32fd860633e673fe5094a63da13",
     "src/runtime/app/crash_guest_memory.h": "41ef14ecbc35afb94caac83af609aa22a09adbc43996c503fa006cc283ed1d8f",
-    "src/runtime/app/game_files.cpp": "5e80bb352ea13951b9a8d08ba861a348675756f26066f58aef89d32595516d70",
+    "src/runtime/app/game_files.cpp": "5b45aba27af782acf6c5c066bc7663bdf9cd52388cde03ff83ac42548a12c33d",
     "src/runtime/app/handover.cpp": "88613bc5558d80b7acfa0a028b73ebb4f63799d71a3be5e9a57701753a57bf2b",
     "src/runtime/app/main.cpp": "fb623efebb4761ffde7685421af082092075eba8b4a114c4d7d9922e1f5a5331",
     "src/runtime/app/settings.cpp": "7a8e4a40a078dae4536f84a26175da25899801a2b6380c0a1eaf00dc07b8cc99",
@@ -3118,6 +3118,17 @@
   },
   "prebuilt_tools": false,
   "source_revision": "601a28e73bbac887cbe8f6d866af539b51e881f1",
-  "source_mode": "committed",
-  "scope": "Build inputs only; no game assets or compatibility certification."
+  "source_mode": "committed-reviewed-overlay",
+  "scope": "Build inputs only; no game assets or compatibility certification.",
+  "reviewed_overlay": {
+    "schema": 1,
+    "base_revision": "601a28e73bbac887cbe8f6d866af539b51e881f1",
+    "files": {
+      "src/runtime/app/game_files.cpp": {
+        "before_sha256": "5e80bb352ea13951b9a8d08ba861a348675756f26066f58aef89d32595516d70",
+        "after_sha256": "5b45aba27af782acf6c5c066bc7663bdf9cd52388cde03ff83ac42548a12c33d"
+      }
+    },
+    "scope": "Log ISO paths as UTF-8 so Windows can load matching renamed discs."
+  }
 }

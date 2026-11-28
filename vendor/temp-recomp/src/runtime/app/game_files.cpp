@@ -49,19 +49,21 @@ using temp_recomp::storage::GameSourceEvent;
 using temp_recomp::storage::GameSourceMatch;
 
 void ReportGameSource(GameSourceEvent event, const fs::path& source, std::string_view detail) {
+    const auto source_utf8 = source.u8string();
+    const auto* source_text = reinterpret_cast<const char*>(source_utf8.c_str());
     switch (event) {
         case GameSourceEvent::InvalidOverride:
             LOGE("game: TEMP_RECOMP_ASSETS must name an existing absolute directory or disc image");
             break;
         case GameSourceEvent::DiscOpenFailed:
-            LOGW("game: %s: %.*s", source.string().c_str(), static_cast<int>(detail.size()), detail.data());
+            LOGW("game: %s: %.*s", source_text, static_cast<int>(detail.size()), detail.data());
             break;
         case GameSourceEvent::ImageMissing:
-            LOGW("game: %s has no %s", source.string().c_str(), IMAGE_XBE);
+            LOGW("game: %s has no %s", source_text, IMAGE_XBE);
             break;
         case GameSourceEvent::ExactImage:
         case GameSourceEvent::DifferentImage:
-            LOGR("Game: %s in %s, sha1 %.*s%s", IMAGE_XBE, source.string().c_str(),
+            LOGR("Game: %s in %s, sha1 %.*s%s", IMAGE_XBE, source_text,
                  static_cast<int>(detail.size()), detail.data(),
                  event == GameSourceEvent::ExactImage ? "" : ", another release");
             break;

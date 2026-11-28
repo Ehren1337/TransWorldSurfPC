@@ -1,15 +1,17 @@
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
 set "SURF_EXE=%~dp0build\retail\Release\transworldsurf_retail.exe"
-set "SURF_IMAGE=%~dp0ISO\TransWorld Surf (USA).iso"
-if not exist "%SURF_IMAGE%" if exist "%~dp0TransWorld Surf (USA).iso" set "SURF_IMAGE=%~dp0TransWorld Surf (USA).iso"
+set "SURF_IMAGE=%~dp0TransWorld Surf (USA).iso"
 if not exist "%SURF_EXE%" (
  echo TransWorld Surf has not been built yet.
  exit /b 1
 )
+for %%I in ("%~dp0ISO\*.iso") do (
+ if /i "%%~xI"==".iso" if exist "%%~fI" if not exist "%%~fI\" set "SURF_IMAGE=%~dp0ISO"
+)
 if not exist "%SURF_IMAGE%" (
- echo The original USA game ISO is missing:
- echo "%SURF_IMAGE%"
+ echo Put the original USA retail .iso in:
+ echo "%~dp0ISO"
  exit /b 1
 )
 rem Keep diagnostic input, captures and comparison flags out of normal play.

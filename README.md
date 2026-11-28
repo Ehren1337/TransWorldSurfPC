@@ -5,7 +5,7 @@ TransWorld Surf USA retail Xbox disc image.
 
 ## Build and play
 
-1. Place your USA retail ISO at `ISO/TransWorld Surf (USA).iso`.
+1. Put your USA retail `.iso` directly in `ISO/`. Any filename works.
 2. Double-click **Build.bat**. The builder checks the required tools and asks for
    the ISO if it needs to extract the matching `default.xbe`.
 3. Run **Play TransWorld Surf.bat** or **Play TransWorld Surf 30 FPS.bat**.
@@ -16,8 +16,8 @@ also supports an adjacent shared `temp-recomp` checkout and a kit selected
 through `TEMP_RECOMP_SDK`.
 
 Run `Build.bat -CheckOnly -NoInstall` for a read-only requirements and
-input check. Add `-Image "ISO\TransWorld Surf (USA).iso"` on a fresh
-checkout.
+input check. Add `-Image "ISO\YourDisc.iso"` on a fresh
+checkout, using your ISO filename.
 
 ## License
 
