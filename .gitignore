@@ -1,0 +1,15 @@
+/build/
+/assets/
+/ISO/*
+!/ISO/README.md
+/hdd*/
+*.iso
+*.xbe
+*.exe
+*.pdb
+*.dmp
+*.zip
+__pycache__/
+*.pyc
+/research/*
+!/research/STATUS.md
