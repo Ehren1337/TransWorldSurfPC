@@ -3,14 +3,18 @@
 This experimental Windows port uses the shared temp-recomp SDK and your original
 TransWorld Surf USA retail Xbox disc image.
 
-1. Place the ISO at `ISO/TransWorld Surf (USA).iso`.
-2. Put the [temp-recomp SDK](https://github.com/Ehren1337/temp-recomp) beside this
-   project and follow its Windows setup instructions.
-3. From a Visual Studio Developer PowerShell opened in this project, run:
+## Build and play
 
-```powershell
-py -3 ..\temp-recomp\scripts\build_game.py . --image "ISO\TransWorld Surf (USA).iso"
-```
+1. Place your USA retail ISO at `ISO/TransWorld Surf (USA).iso`.
+2. Double-click **Build.bat**. The builder checks the required tools and asks for
+   the ISO if it needs to extract the matching `default.xbe`.
+3. Run **Play TransWorld Surf.bat** or **Play TransWorld Surf 30 FPS.bat**.
+   Both load the ISO directly.
 
-After the build, start `Play TransWorld Surf.bat` or
-`Play TransWorld Surf 30 FPS.bat`. Both read the ISO directly.
+The launcher uses the pinned shared SDK under `vendor/temp-recomp`. It
+also supports an adjacent shared `temp-recomp` checkout and a kit selected
+through `TEMP_RECOMP_SDK`.
+
+Run `Build.bat -CheckOnly -NoInstall` for a read-only requirements and
+input check. Add `-Image "ISO\TransWorld Surf (USA).iso"` on a fresh
+checkout.

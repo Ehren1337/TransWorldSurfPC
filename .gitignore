@@ -13,3 +13,8 @@ __pycache__/
 *.pyc
 /research/*
 !/research/STATUS.md
+!/vendor/temp-recomp/
+!/vendor/temp-recomp/**
+/vendor/temp-recomp/**/__pycache__/
+/vendor/temp-recomp/**/*.py[cod]
+/vendor/temp-recomp/build/
